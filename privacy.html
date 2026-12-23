@@ -22,7 +22,7 @@
   <a href="./privacy.html">Privacy Policy</a>
   <a href="./terms.html">Terms of Service</a>
 </div>
-<p class="updated">Last updated: November 26, 2026</p>
+<p class="updated">Last updated: December 23, 2026</p>
 
 <p>This Privacy Policy explains how <strong>Aydmaxx Shorts Uploader</strong> (the "Tool"), a private
 internal automation tool, handles data. The Tool is used only by the owners of the
@@ -54,9 +54,11 @@ sends private notifications to the Owner's own Telegram chat through the Telegra
   Telegram channels, and to manage those videos.</li>
   <li>To help the Owners reply to comments and direct messages. When a new comment appears on an Owner's
   post or a new direct message arrives, the Tool sends the comment or message text, the person's username,
-  the post caption and the Owners' own notes about the video to Google's Gemini model on Google Cloud Vertex AI
-  to draft a reply (from October 23 to November 25, 2026 Anthropic's Claude model drafted these replies; since
-  November 26, 2026, when Gemini does not answer, the same data is sent to Anthropic's Claude instead), then shows the text and the draft to the
+  the post caption and the Owners' own notes about the video to Anthropic's Claude models
+  through the Anthropic API to draft a reply (Claude Haiku 5.5; if it does not answer, Claude Sonnet 5.5). The request also
+  includes earlier messages of the same thread and examples of the Owners' earlier replies together with the comments they
+  answered. From November 25 to December 23, 2026 these replies were drafted by Google's Gemini model on Google Cloud
+  Vertex AI, with Claude as a backup since November 26; Gemini is no longer used for them. The Tool then shows the text and the draft to the
   Owner in Telegram. <strong>Since October 28, 2026, on @aydan_makhmudov and @xinakitchen, replies to ordinary comments (thanks, short stories
   and questions answered in the video) are posted automatically, some time after the comment and at a
   limited pace; emoji-only comments and comments addressed to other people are left without a reply.
@@ -74,10 +76,8 @@ decisions about anyone. It has no external users.</p>
 
 <h2>3. Sharing</h2>
 <p>No data is sold or rented. Data is transmitted only to the services needed for the functions above:
-Google/YouTube (YouTube API Services), Meta/Instagram (Instagram API), Google Gemini on Google Cloud Vertex AI
-(drafting replies; Google processes this data under the Google Cloud terms and the
-<a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Privacy Notice</a>), Anthropic Claude
-(drafted replies until November 25, 2026 and, since November 26, 2026, when Gemini does not answer; Anthropic processes this data under its own terms
+Google/YouTube (YouTube API Services), Meta/Instagram (Instagram API), Anthropic Claude
+(drafting replies; Anthropic processes this data under its own terms
 and the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>), Telegram (the Owners' channels
 and the Owner's private notifications) and Cloudflare (R2: temporary hosting of the Owners' own video files
 and covers so that Instagram can fetch them for publishing; Workers: receiving Instagram's notifications about
